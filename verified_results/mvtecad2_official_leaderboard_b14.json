@@ -1,0 +1,63 @@
+{
+  "benchmark": "MVTec AD 2 Official Blind Leaderboard (benchmark.mvtec.com)",
+  "submission_id": "ce60d8ca-09c0-43b0-a743-11576a474da5",
+  "date": "2026-12-14",
+  "model_name": "SpecHP (DINOv2-B-14)",
+  "config": "DINOv2-ViT-B/14-reg4, 448x448, blocks 6-9, w_c=0.04, p=8 reflect-padded, 0-Aug, training-free",
+  "runtime_ms": 6,
+  "memory_mb": 198,
+  "total_leaderboard_entries": 1194,
+  "test_private": {
+    "au_pro_005_mean": 46.37,
+    "rank_au_pro_005": 754,
+    "class_f1_mean": 76.11,
+    "rank_class_f1": 555,
+    "seg_f1_mean": 17.78,
+    "per_category_au_pro_005": {
+      "can": 13.7,
+      "fabric": 41.87,
+      "fruit_jelly": 62.12,
+      "rice": 46.25,
+      "sheet_metal": 40.71,
+      "vial": 70.24,
+      "wallplugs": 27.27,
+      "walnuts": 68.81
+    }
+  },
+  "test_private_mixed": {
+    "au_pro_005_mean": 39.82,
+    "rank_au_pro_005": 763,
+    "class_f1_mean": 77.73,
+    "rank_class_f1": 466,
+    "seg_f1_mean": 12.39,
+    "per_category_au_pro_005": {
+      "can": 11.12,
+      "fabric": 41.58,
+      "fruit_jelly": 61.47,
+      "rice": 45.63,
+      "sheet_metal": 36.56,
+      "vial": 66.19,
+      "wallplugs": 5.19,
+      "walnuts": 50.79
+    }
+  },
+  "notable_leaderboard_references": {
+    "PatchCore_WRN50_2": {
+      "rank": 851,
+      "priv_pro05": 37.64,
+      "mix_pro05": 35.11,
+      "runtime_ms": 99,
+      "memory_mb": 574
+    },
+    "VAND2026_AnomalyDino": {
+      "rank": 779,
+      "priv_pro05": 44.22,
+      "mix_pro05": 40.4
+    },
+    "SubspaceAD_baseline": {
+      "rank": 690,
+      "priv_pro05": 49.91,
+      "mix_pro05": 45.06
+    }
+  }
+}
